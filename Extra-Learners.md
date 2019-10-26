@@ -2,9 +2,9 @@
 
 
 ### Fully implemented
-* [mlr3learners.extratrees](https://github.com/mlr3learners/mlr3learners.extratrees) implements `extraTrees::extraTrees` [![Build Status](https://travis-ci.org/mlr-org/mlr3learners.extratrees.svg?branch=master)](https://travis-ci.org/mlr3learners/mlr3learners.extratrees)
-* [mlr3learners.mboost](https://github.com/mlr3learners/mlr3learners.mboost) implements `mboost::gamboost` [![Build Status](https://travis-ci.org/mlr-org/mlr3learners.mboost.svg?branch=master)](https://travis-ci.org/mlr3learners/mlr3learners.mboost)
-* [mlr3learners.fnn](https://github.com/mlr3learners/mlr3learners.fnn) implements `FNN::knn` [![Build Status](https://travis-ci.org/mlr-org/mlr3learners.fnn.svg?branch=master)](https://travis-ci.org/mlr3learners/mlr3learners.fnn)
+* [mlr3learners.extratrees](https://github.com/mlr3learners/mlr3learners.extratrees) implements `extraTrees::extraTrees` [![Build Status](https://travis-ci.org/mlr3learners/mlr3learners.mboost.svg?branch=master)](https://travis-ci.org/mlr3learners/mlr3learners.extratrees)
+* [mlr3learners.mboost](https://github.com/mlr3learners/mlr3learners.mboost) implements `mboost::gamboost` [![Build Status](https://travis-ci.org/mlr3learners/mlr3learners.mboost.svg?branch=master)](https://travis-ci.org/mlr3learners/mlr3learners.mboost)
+* [mlr3learners.fnn](https://github.com/mlr3learners/mlr3learners.fnn) implements `FNN::knn` [![Build Status](https://travis-ci.org/mlr3learners/mlr3learners.fnn.svg?branch=master)](https://travis-ci.org/mlr3learners/mlr3learners.fnn)
 
 
 ### Awaits review
