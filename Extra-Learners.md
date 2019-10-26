@@ -8,7 +8,7 @@
 * [mlr3learner.ksvm](https://github.com/mlr3learners/mlr3learner.ksvm) implements `kernlab::ksvm` ![](https://camo.githubusercontent.com/1c9f1b3ecae5c828e9335736f742d70439d16514/68747470733a2f2f7472617669732d63692e6f72672f6d6c72336c6561726e6572732f6d6c72336c6561726e65722d6b73766d2e7376673f6272616e63683d6d6173746572)
 
 ### Awaits review
-These learners are working but need to be reviewed. Note that you probably have to switch to a branch to get the latest release. 
+These learners are working but need to be reviewed. Note that you probably have to switch the branch to get the latest release. 
 * [mlr3learners.liblinear](https://github.com/mlr3learners/mlr3learners.liblinear) implements `LiblineaR::LiblineaR`
 * [mlr3learners.gbm](https://github.com/mlr3learners/mlr3learners.gbm) implements `gbm::gbm`
 
