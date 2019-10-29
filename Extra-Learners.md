@@ -13,4 +13,4 @@ These learners are working but need to be reviewed. Note that you probably have 
 
 ### In progress
 * [mlr3learner.ctree](https://github.com/mlr3learners/mlr3learner.ctree) implements `partykit::ctree`
-* [mlr3learner.ksvm](https://github.com/mlr3learners/mlr3learner.ksvm) implements `kernlab::ksvm` 
+* [mlr3learners.ksvm](https://github.com/mlr3learners/mlr3learners.ksvm) implements `kernlab::ksvm` 
