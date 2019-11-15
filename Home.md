@@ -1,4 +1,4 @@
-<img src="https://github.com/mlr-org/mlr/blob/master/man/figures/logo_navbar.png" style="width: 100%"/> 
+<img src="https://github.com/mlr-org/mlr/blob/master/man/figures/logo.png" width=100/> 
 
 ## List of additional learners not shipped with mlr3/mlr3learners
 
