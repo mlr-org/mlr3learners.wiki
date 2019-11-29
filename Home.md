@@ -5,28 +5,28 @@
 
 ### Fully implemented
 
-| Learner Name | Upstream package | CI Status |
-| ------------ | ---------------- | --------- |
-| [mlr3learners.extratrees](https://github.com/mlr3learners/mlr3learners.extratrees) | `extraTrees::extraTrees` | [![Build Status](https://img.shields.io/travis/mlr3learners/mlr3learners.extratrees/master?label=Linux&logo=travis&style=flat-square)](https://travis-ci.org/mlr3learners/mlr3learners.extratrees)
-| [mlr3learners.fnn](https://github.com/mlr3learners/mlr3learners.fnn) | `FNN::knn` | [![Build Status](https://img.shields.io/travis/mlr3learners/mlr3learners.fnn/master?label=Linux&logo=travis&style=flat-square)](https://travis-ci.org/mlr3learners/mlr3learners.fnn)
-| [mlr3learners.mboost](https://github.com/mlr3learners/mlr3learners.mboost) | `mboost::gamboost` | [![Build Status](https://img.shields.io/travis/mlr3learners/mlr3learners.mboost/master?label=Linux&logo=travis&style=flat-square)](https://travis-ci.org/mlr3learners/mlr3learners.mboost)
+| Learner Name | Upstream package | Learners | CI Status |
+| ------------ | ---------------- | -------- | --------- |
+| [mlr3learners.extratrees](https://github.com/mlr3learners/mlr3learners.extratrees) | `extraTrees` | `extraTrees` | [![Build Status](https://img.shields.io/travis/mlr3learners/mlr3learners.extratrees/master?label=Linux&logo=travis&style=flat-square)](https://travis-ci.org/mlr3learners/mlr3learners.extratrees)
+| [mlr3learners.fnn](https://github.com/mlr3learners/mlr3learners.fnn) | `FNN` | `knn` | [![Build Status](https://img.shields.io/travis/mlr3learners/mlr3learners.fnn/master?label=Linux&logo=travis&style=flat-square)](https://travis-ci.org/mlr3learners/mlr3learners.fnn)
+| [mlr3learners.mboost](https://github.com/mlr3learners/mlr3learners.mboost) | `mboost` | `gamboost` `glmboost` | [![Build Status](https://img.shields.io/travis/mlr3learners/mlr3learners.mboost/master?label=Linux&logo=travis&style=flat-square)](https://travis-ci.org/mlr3learners/mlr3learners.mboost)
 
 ### Awaits review
 
 These learners are working but need to be reviewed. Note that you probably have to switch the branch to get the latest release. 
 
-| Learner Name | Upstream package | 
-| ------------ | ---------------- |
-| [mlr3learners.gbm](https://github.com/mlr3learners/mlr3learners.gbm) | `gbm::gbm` 
-| [mlr3learners.liblinear](https://github.com/mlr3learners/mlr3learners.liblinear) | `LiblineaR::LiblineaR`
-| [mlr3learners.earth](https://github.com/mlr3learners/mlr3learners.earth) | `earth::earth`
-| [mlr3learners.randomForest](https://github.com/mlr3learners/mlr3learners.randomForest) | `randomForest::randomForest`
+| Learner Name | Upstream package | Learners |
+| ------------ | ---------------- | -------- |
+| [mlr3learners.gbm](https://github.com/mlr3learners/mlr3learners.gbm) | `gbm` | `gbm` 
+| [mlr3learners.liblinear](https://github.com/mlr3learners/mlr3learners.liblinear) | `LiblineaR` | `LiblineaR`
+| [mlr3learners.earth](https://github.com/mlr3learners/mlr3learners.earth) | `earth` | `earth`
+| [mlr3learners.randomForest](https://github.com/mlr3learners/mlr3learners.randomForest) | `randomForest` | `randomForest`
 
 ### In progress
 
-| Learner Name | Upstream package | 
-| ------------ | ---------------- |
-| [mlr3learner.ctree](https://github.com/mlr3learners/mlr3learner.ctree) | `partykit::ctree`
-| [mlr3learners.ksvm](https://github.com/mlr3learners/mlr3learners.ksvm) | `kernlab::ksvm` 
-| [mlr3learners.Rborist](https://github.com/mlr3learners/mlr3learners.Rborist) | `Rborist::Rborist`
-| [mlr3learners.countglm](https://github.com/mlr3learners/mlr3learners.countglm) | `stats::glm`
+| Learner Name | Upstream package | Learners |
+| ------------ | ---------------- | -------- |
+| [mlr3learner.ctree](https://github.com/mlr3learners/mlr3learner.ctree) | `partykit` | `ctree`
+| [mlr3learners.ksvm](https://github.com/mlr3learners/mlr3learners.ksvm) | `kernlab` | `ksvm` 
+| [mlr3learners.Rborist](https://github.com/mlr3learners/mlr3learners.Rborist) | `Rborist` | `Rborist`
+| [mlr3learners.countglm](https://github.com/mlr3learners/mlr3learners.countglm) | `stats` | `glm`
