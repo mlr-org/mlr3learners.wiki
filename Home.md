@@ -21,6 +21,7 @@ These learners are working but need to be reviewed. Note that you probably have 
 | [mlr3learners.liblinear](https://github.com/mlr3learners/mlr3learners.liblinear) | `LiblineaR` | `LiblineaR`
 | [mlr3learners.earth](https://github.com/mlr3learners/mlr3learners.earth) | `earth` | `earth`
 | [mlr3learners.randomForest](https://github.com/mlr3learners/mlr3learners.randomForest) | `randomForest` | `randomForest`
+| [mlr3learners.dbarts](https://github.com/mlr3learners/mlr3learners.dbarts) | `dbarts` | `dbarts` |
 
 ### In progress
 
