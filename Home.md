@@ -31,6 +31,7 @@ These learners are working but need to be reviewed. Note that you probably have 
 | [mlr3learners.ksvm](https://github.com/mlr3learners/mlr3learners.ksvm) | `kernlab` | `ksvm` 
 | [mlr3learners.Rborist](https://github.com/mlr3learners/mlr3learners.Rborist) | `Rborist` | `Rborist`
 | [mlr3learners.countglm](https://github.com/mlr3learners/mlr3learners.countglm) | `stats` | `glm`
+| [mlr3learners.lightgbm](https://github.com/mlr3learners/mlr3learners.lightgbm) | `lightgbm` | `lgb.train`, `lgb.cv`
 
 # Installation
 
