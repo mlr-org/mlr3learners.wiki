@@ -31,3 +31,7 @@ These learners are working but need to be reviewed. Note that you probably have 
 | [mlr3learners.ksvm](https://github.com/mlr3learners/mlr3learners.ksvm) | `kernlab` | `ksvm` 
 | [mlr3learners.Rborist](https://github.com/mlr3learners/mlr3learners.Rborist) | `Rborist` | `Rborist`
 | [mlr3learners.countglm](https://github.com/mlr3learners/mlr3learners.countglm) | `stats` | `glm`
+
+# Installation
+
+It is possible to have a CRAN-like installation via `install.packages()` by installing the learners from [mlr3learners.drat](https://github.com/mlr3learners/mlr3learners.extratrees). 
