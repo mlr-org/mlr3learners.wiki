@@ -17,22 +17,22 @@ These learners are working but need to be reviewed. Note that you probably have 
 
 | mlr3 package | upstream package | package functions |
 | ------------ | ---------------- | ----------------- |
-| [mlr3learners.gbm](https://github.com/mlr3learners/mlr3learners.gbm) | `gbm` | `gbm` 
 | [mlr3learners.liblinear](https://github.com/mlr3learners/mlr3learners.liblinear) | `LiblineaR` | `LiblineaR`
 | [mlr3learners.earth](https://github.com/mlr3learners/mlr3learners.earth) | `earth` | `earth`
 | [mlr3learners.randomForest](https://github.com/mlr3learners/mlr3learners.randomForest) | `randomForest` | `randomForest`
 | [mlr3learners.dbarts](https://github.com/mlr3learners/mlr3learners.dbarts) | `dbarts` | `bart` |
+| [mlr3learner.ctree](https://github.com/mlr3learners/mlr3learner.ctree) | `partykit` | `ctree`
+| [mlr3learners.ksvm](https://github.com/mlr3learners/mlr3learners.ksvm) | `kernlab` | `ksvm` 
+| [mlr3learners.lightgbm](https://github.com/mlr3learners/mlr3learners.lightgbm) | `lightgbm` | `lgb.train`, `lgb.cv`
 
 ### In progress
 
 | mlr3 package | upstream package | package functions |
 | ------------ | ---------------- | ----------------- |
-| [mlr3learner.ctree](https://github.com/mlr3learners/mlr3learner.ctree) | `partykit` | `ctree`
-| [mlr3learners.ksvm](https://github.com/mlr3learners/mlr3learners.ksvm) | `kernlab` | `ksvm` 
+| [mlr3learners.gbm](https://github.com/mlr3learners/mlr3learners.gbm) | `gbm` | `gbm` 
 | [mlr3learners.Rborist](https://github.com/mlr3learners/mlr3learners.Rborist) | `Rborist` | `Rborist`
 | [mlr3learners.countglm](https://github.com/mlr3learners/mlr3learners.countglm) | `stats` | `glm`
-| [mlr3learners.lightgbm](https://github.com/mlr3learners/mlr3learners.lightgbm) | `lightgbm` | `lgb.train`, `lgb.cv`
 
 # Installation
 
-It is possible to have a CRAN-like installation via `install.packages()` by installing the learners from [mlr3learners.drat](https://github.com/mlr3learners/mlr3learners.extratrees). 
+It is possible to have a CRAN-like installation via `install.packages()` by installing the learners from [mlr3learners.drat](https://github.com/mlr3learners/mlr3learners.drat). 
