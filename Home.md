@@ -32,6 +32,7 @@ These learners are working but need to be reviewed. Note that you probably have 
 | [mlr3learners.gbm](https://github.com/mlr3learners/mlr3learners.gbm) | `gbm` | `gbm` 
 | [mlr3learners.Rborist](https://github.com/mlr3learners/mlr3learners.Rborist) | `Rborist` | `Rborist`
 | [mlr3learners.countglm](https://github.com/mlr3learners/mlr3learners.countglm) | `stats` | `glm`
+| [mlr3learners.h2o](https://github.com/mlr3learners/mlr3learners.h2o)| `h2o` |`h2o.glm`, `h2o.glrm`, `h2o.gbm`, `h2o.randomForest`, `h2o.deeplearning`
 
 # Installation
 
