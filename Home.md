@@ -5,11 +5,11 @@
 
 ### Fully implemented
 
-| mlr3 Package | Upstream Package | Algorithms | CI Status | Maintainer |
-| ------------ | ---------------- | ----------------- | --------- | ---------- |
-| [mlr3learners.extratrees](https://github.com/mlr3learners/mlr3learners.extratrees) | `extraTrees` | `extraTrees` | [![R CMD Check via {tic}](https://img.shields.io/github/workflow/status/mlr3learners/mlr3learners.extratrees/R%20CMD%20Check%20via%20%7Btic%7D?logo=github&label=R%20CMD%20Check%20via%20{tic}&style=flat-square)](https://github.com/mlr3learners/mlr3learners.extratrees/actions) | [Marc Becker](https://github.com/be-marc) |
-| [mlr3learners.fnn](https://github.com/mlr3learners/mlr3learners.fnn) | `FNN` | `knn` | [![Build Status](https://img.shields.io/travis/mlr3learners/mlr3learners.fnn/master?label=Linux&logo=travis&style=flat-square)](https://travis-ci.org/mlr3learners/mlr3learners.fnn) | [Marc Becker](https://github.com/be-marc) |
-| [mlr3learners.mboost](https://github.com/mlr3learners/mlr3learners.mboost) | `mboost` | `gamboost` `glmboost` | [![R CMD Check via {tic}](https://img.shields.io/github/workflow/status/mlr3learners/mlr3learners.mboost/R%20CMD%20Check%20via%20%7Btic%7D?logo=github&label=R%20CMD%20Check%20via%20{tic}&style=flat-square)](https://github.com/mlr3learners/mlr3learners.mboost/actions) | [Marc Becker](https://github.com/be-marc)
+| CI Status    | mlr3 Package     | Upstream Package  | Algorithms | Maintainer |
+| ------------ | ---------------- | ----------------- | ---------- | ---------- |
+| [![R CMD Check via {tic}](https://img.shields.io/github/workflow/status/mlr3learners/mlr3learners.mboost/R%20CMD%20Check%20via%20%7Btic%7D?logo=github&style=flat-square)](https://github.com/mlr3learners/mlr3learners.mboost/actions) | [mlr3learners.extratrees](https://github.com/mlr3learners/mlr3learners.extratrees) | `extraTrees` | `extraTrees` | [Marc Becker](https://github.com/be-marc) |
+| [![R CMD Check via {tic}](https://img.shields.io/github/workflow/status/mlr3learners/mlr3learners.fnn/R%20CMD%20Check%20via%20%7Btic%7D?logo=github&style=flat-square)](https://github.com/mlr3learners/mlr3learners.fnn/actions) | [mlr3learners.fnn](https://github.com/mlr3learners/mlr3learners.fnn) | `FNN` | `knn` | [Marc Becker](https://github.com/be-marc) |
+| [![R CMD Check via {tic}](https://img.shields.io/github/workflow/status/mlr3learners/mlr3learners.mboost/R%20CMD%20Check%20via%20%7Btic%7D?logo=github&style=flat-square)](https://github.com/mlr3learners/mlr3learners.mboost/actions) | [mlr3learners.mboost](https://github.com/mlr3learners/mlr3learners.mboost) | `mboost` | `gamboost` `glmboost` | [Marc Becker](https://github.com/be-marc)
 
 ### Awaits review
 
