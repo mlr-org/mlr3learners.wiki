@@ -1,9 +1,7 @@
-<img src="https://github.com/mlr-org/mlr/blob/master/man/figures/logo.png" width=100/>
+# Additional learners for mlr3 <img src="https://github.com/mlr-org/mlr/blob/master/man/figures/logo.png" width=140 align="right"/>
 
-# Additional mlr3learners
-
-The following learners are shipped in their own packages to keep the {mlr3learners} package small.
-Not all of them have necessarily been developed by the mlr-org team.
+The following learners are shipped in their own packages to keep the {mlr3learners} package small.  
+Not all of them have necessarily been developed by the mlr-org team.  
 Also, learners might possibly be maintained by external persons.
 
 See the section in the {mlr3learners} README on [how to add/request a new learner](https://github.com/mlr-org/mlr3learners#requestingadding-additional-learners).
