@@ -36,7 +36,6 @@ These learners are working but need to be reviewed. Note that you probably have 
 |     | [mlr3learners.gbm](https://github.com/mlr3learners/mlr3learners.gbm)           | `gbm::gbm`                                                                                        |            |
 |     | [mlr3learners.countglm](https://github.com/mlr3learners/mlr3learners.countglm) | `stats::glm`                                                                                      |            |
 |     | [mlr3learners.Rborist](https://github.com/mlr3learners/mlr3learners.Rborist)   | `Rborist::Rborist`                                                                                |            |
-
 # Installation
 
 It is possible to have a CRAN-like installation via `install.packages()` by installing the learners from [mlr3learners.drat](https://github.com/mlr3learners/mlr3learners.drat).
