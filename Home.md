@@ -39,3 +39,15 @@ These learners are working but need to be reviewed. Note that you probably have 
 # Installation
 
 It is possible to have a CRAN-like installation via `install.packages()` by installing the learners from [mlr3learners.drat](https://github.com/mlr3learners/mlr3learners.drat).
+
+
+# Wishlist
+
+* classif.C50
+* cforest, should be with ctree in one "partykit" package
+* classif.JRip
+* classif.nnet
+* all algos from klaR (that mlr2 had)
+* regr.cubits
+* regr.earth
+* every MODERN COOL gaussian process you can find in R
