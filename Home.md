@@ -21,12 +21,12 @@ These learners are working but need to be reviewed. Note that you probably have 
 | CI  | mlr3 Package                                                                           | Package and Function(s)                   | Maintainer |
 | --- | -------------------------------------------------------------------------------------- | ----------------------------------------- | ---------- |
 |     | [mlr3learner.ctree](https://github.com/mlr3learners/mlr3learner.ctree)                 | `partykit:ctree`                          | [Marc Becker (@be-marc)](https://github.com/be-marc) |
-|     | [mlr3learners.dbarts](https://github.com/mlr3learners/mlr3learners.dbarts)             | `dbarts::bart`                            |            |
-|     | [mlr3learners.earth](https://github.com/mlr3learners/mlr3learners.earth)               | `earth::earth`                            |     |
+|     | [mlr3learners.dbarts](https://github.com/mlr3learners/mlr3learners.dbarts)             | `dbarts::bart`                            | [Chris Kennedy (@ck37)](https://github.com/ck37) |
+|     | [mlr3learners.earth](https://github.com/mlr3learners/mlr3learners.earth)               | `earth::earth`                            | [Philipp Kopper (@pkopper)](https://github.com/pkopper) |
 |     | [mlr3learners.ksvm](https://github.com/mlr3learners/mlr3learners.ksvm)                 | `kernlab::ksvm`                           | [Marc Becker (@be-marc)](https://github.com/be-marc) |
 |     | [mlr3learners.liblinear](https://github.com/mlr3learners/mlr3learners.liblinear)       | `LiblineaR::LiblineaR`                    | [Marc Becker (@be-marc)](https://github.com/be-marc) |
-|     | [mlr3learners.lightgbm](https://github.com/mlr3learners/mlr3learners.lightgbm)         | `lightgbm::lgb.train`, `lightgbm::lgb.cv` |            |
-|     | [mlr3learners.randomForest](https://github.com/mlr3learners/mlr3learners.randomForest) | `randomForest::randomForest`              |            |
+|     | [mlr3learners.lightgbm](https://github.com/mlr3learners/mlr3learners.lightgbm)         | `lightgbm::lgb.train`, `lightgbm::lgb.cv` | [Lorenz Kapsner (@kapsner)](https://github.com/kapsner) |
+|     | [mlr3learners.randomForest](https://github.com/mlr3learners/mlr3learners.randomForest) | `randomForest::randomForest`              | [Philipp Kopper (@pkopper)](https://github.com/pkopper) |
 
 ## In progress
 
@@ -34,7 +34,7 @@ These learners are working but need to be reviewed. Note that you probably have 
 | --- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------- | ---------- |
 |     | [mlr3learners.h2o](https://github.com/mlr3learners/mlr3learners.h2o)           | `h2o::h2o.glm`, `h2o::h2o.glrm`, `h2o::h2o.gbm`, `h2o::h2o.randomForest`, `h2o::h2o.deeplearning` | [Marc Becker (@be-marc)](https://github.com/be-marc) |
 |     | [mlr3learners.gbm](https://github.com/mlr3learners/mlr3learners.gbm)           | `gbm::gbm`                                                                                        | [Marc Becker (@be-marc)](https://github.com/be-marc) |
-|     | [mlr3learners.countglm](https://github.com/mlr3learners/mlr3learners.countglm) | `stats::glm`                                                                                      |            |
+|     | [mlr3learners.countglm](https://github.com/mlr3learners/mlr3learners.countglm) | `stats::glm`                                                                                      | [Philipp Kopper (@pkopper)](https://github.com/pkopper) |
 |     | [mlr3learners.Rborist](https://github.com/mlr3learners/mlr3learners.Rborist)   | `Rborist::Rborist`                                                                                | [Philipp Kopper (@pkopper)](https://github.com/pkopper) |
 # Installation
 
