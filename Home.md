@@ -37,4 +37,5 @@ It is possible to have a CRAN-like installation via `install.packages()` by inst
 - all algos from klaR (that mlr2 had)
 - regr.cubits
 - regr.earth
+- classif | regr.catboost (+ install_catboost() function)
 - every MODERN COOL gaussian process you can find in R
