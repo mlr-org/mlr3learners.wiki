@@ -33,7 +33,6 @@ It is possible to have a CRAN-like installation via `install.packages()` by inst
 
 # Wishlist
 
-- classif.C50 (in progress, @henrifnk)
 - cforest, should be with ctree in one "partykit" package
 - classif.JRip (in progress, @henrifnk)
 - classif.nnet (in progress, @henrifnk)
