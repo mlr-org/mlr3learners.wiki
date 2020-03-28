@@ -26,6 +26,7 @@ See the section in the {mlr3learners} README on [how to add/request a new learne
 | [![R CMD Check via {tic}](https://img.shields.io/github/workflow/status/mlr3learners/mlr3learners.countglm/R%20CMD%20Check%20via%20%7Btic%7D?logo=github&style=flat-square)](https://github.com/mlr3learners/mlr3learners.countglm/actions) | [mlr3learners.countglm](https://github.com/mlr3learners/mlr3learners.countglm) <br> `stats::glm()` <br> [@pkopper](https://github.com/pkopper)                                                                           | `classif.countglm` <br> `regr.countglm`                                                                                                                                                                                                                 |
 | [![R CMD Check via {tic}](https://img.shields.io/github/workflow/status/mlr3learners/mlr3learners.Rborist/R%20CMD%20Check%20via%20%7Btic%7D?logo=github&style=flat-square)](https://github.com/mlr3learners/mlr3learners.Rborist/actions)   | [mlr3learners.Rborist](https://github.com/mlr3learners/mlr3learners.Rborist) <br> `Rborist::Rborist()` <br> [@pkopper](https://github.com/pkopper)                                                                       | `classif.Rborist` <br> `regr.Rborist`                                                                                                                                                                                                                   |
 | [![R CMD Check via {tic}](https://img.shields.io/github/workflow/status/mlr3learners/mlr3learners.C50/R%20CMD%20Check%20via%20%7Btic%7D?logo=github&style=flat-square)](https://github.com/mlr3learners/mlr3learners.C50/actions)   | [mlr3learners.C50](https://github.com/mlr3learners/mlr3learners.C50) <br> `C50::C5.0()` <br> [@henrifnk](https://github.com/henrifnk)                                                                       | `classif.C5.0` <br>                                                                                                                                                                                                                    |
+| [![R CMD Check via {tic}](https://img.shields.io/github/workflow/status/mlr3learners/mlr3learners.C50/R%20CMD%20Check%20via%20%7Btic%7D?logo=github&style=flat-square)](https://github.com/henrifnk/mlr3learners.RWeka/actions)   | [mlr3learners.RWeka](https://github.com/henrifnk/mlr3learners.RWeka) <br> `RWeka::JRip()` <br> [@henrifnk](https://github.com/henrifnk)                                                                       | `classif.JRip` <br>                                                                                                                                                                                                                    |
 
 # Installation
 
@@ -34,7 +35,6 @@ It is possible to have a CRAN-like installation via `install.packages()` by inst
 # Wishlist
 
 - cforest, should be with ctree in one "partykit" package
-- classif.JRip (in progress, @henrifnk)
 - classif.nnet (in progress, @henrifnk)
 - all algos from klaR (that mlr2 had)
 - regr.cubits
